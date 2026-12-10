@@ -1,0 +1,10 @@
+# Synthetic training data only. IP addresses use documentation ranges.
+2026-12-10T09:01:00Z sshd: Failed password for invalid user admin from 192.0.2.10 port 50122
+2026-12-10T09:01:12Z sshd: Failed password for invalid user admin from 192.0.2.10 port 50123
+2026-12-10T09:01:25Z sshd: Failed password for invalid user root from 192.0.2.10 port 50124
+2026-12-10T09:01:39Z sshd: Failed password for invalid user test from 192.0.2.10 port 50125
+2026-12-10T09:01:51Z sshd: Failed password for invalid user guest from 192.0.2.10 port 50126
+2026-12-10T09:02:15Z sshd: Accepted password for analyst from 192.0.2.10 port 50127
+2026-12-10T09:05:00Z sshd: Failed password for invalid user admin from 198.51.100.23 port 60201
+2026-12-10T09:06:10Z sudo: analyst : TTY=pts/0 ; COMMAND=/usr/bin/systemctl status ssh
+2026-12-10T09:08:00Z sshd: Accepted password for student from 203.0.113.8 port 60331
