@@ -11,6 +11,34 @@ A beginner-friendly cybersecurity project that demonstrates basic security log m
 - Detect privileged-command activity in the sample data.
 - Generate a structured JSON alert report for basic triage.
 
+## Sample JSON Alert Output
+
+```json
+[
+  {
+    "alert_type": "repeated_failed_logins",
+    "severity": "high",
+    "source_ip": "192.0.2.10",
+    "event_count": 5,
+    "description": "5 failed login attempts were found for this source IP."
+  },
+  {
+    "alert_type": "successful_login_after_repeated_failures",
+    "severity": "medium",
+    "source_ip": "192.0.2.10",
+    "event_count": 6,
+    "description": "A successful login followed multiple failed attempts from the same IP."
+  },
+  {
+    "alert_type": "privileged_command_review",
+    "severity": "low",
+    "source_ip": null,
+    "event_count": 1,
+    "description": "Review privileged command activity: /usr/bin/systemctl status ssh"
+  }
+]
+```
+
 ## Project structure
 ```text
 siem-log-monitoring-lab/
