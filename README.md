@@ -20,7 +20,7 @@ siem-log-monitoring-lab/
 ├── sample_logs/
 │   └── auth.log
 └── reports/
-    └── .gitkeep
+    └── alerts.json
 ```
 
 ## Requirements
